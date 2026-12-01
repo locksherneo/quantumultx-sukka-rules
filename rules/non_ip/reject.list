@@ -3,6 +3,7 @@
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
 # Type: main; policy: reject; rules: 319
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, reject
 host-suffix, data, reject
 host-suffix, api.bz, reject
 host-suffix, bgp.co, reject
@@ -59,7 +60,6 @@ host-suffix, holashop.org, reject
 host-suffix, lum-bext.com, reject
 host-suffix, proxyway.com, reject
 host-suffix, taxility.com, reject
-host-suffix, amplitude.com, reject
 host-suffix, brightvpn.com, reject
 host, dns.iqiyi.com, reject
 host, doh.iqiyi.com, reject

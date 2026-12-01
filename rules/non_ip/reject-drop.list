@@ -3,6 +3,7 @@
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
 # Type: main; policy: reject; rules: 31
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, reject
 host-suffix, null, reject
 host-suffix, jpush.cn, reject
 host-suffix, jpush.io, reject
@@ -12,7 +13,6 @@ host-suffix, undefined, reject
 host-suffix, gepush.com, reject
 host-suffix, slackb.com, reject
 host-suffix, trace.qq.com, reject
-host-suffix, amplitude.com, reject
 host-suffix, beacon.qq.com, reject
 host, api.segment.io, reject
 host-suffix, geo2.adobe.com, reject

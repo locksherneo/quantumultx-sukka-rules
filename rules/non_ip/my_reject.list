@@ -2,7 +2,8 @@
 # Source: https://ruleset.skk.moe/List/non_ip/my_reject.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: reject; rules: 48
+# Type: main; policy: reject; rules: 49
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, reject
 host-suffix, pipi.cn, reject
 host-suffix, ule.com, reject
 host-suffix, adobe.io, reject

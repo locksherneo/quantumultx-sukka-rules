@@ -2,7 +2,10 @@
 # Source: https://ruleset.skk.moe/List/non_ip/domestic_cdn.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: proxy; rules: 27
+# Type: main; policy: proxy; rules: 33
+host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+host-suffix, qpic.cn, proxy
+host-suffix, qlogo.cn, proxy
 host-suffix, tbcdn.cn, proxy
 host-suffix, hdslb.com, proxy
 host-suffix, qhimg.com, proxy
@@ -15,10 +18,13 @@ host-suffix, sinaimg.cn, proxy
 host-suffix, biliimg.com, proxy
 host-suffix, sinaimg.com, proxy
 host, c.weixin.com, proxy
+host-suffix, video.qq.com, proxy
 host-suffix, 360buyimg.com, proxy
 host-suffix, music.126.net, proxy
 host, www.weixin.com, proxy
+host-suffix, res.netease.com, proxy
 host-suffix, alipayobjects.com, proxy
+host-suffix, fp.ps.netease.com, proxy
 host, app.jianguoyun.com, proxy
 host, time.xtracloud.net, proxy
 host, comet.jianguoyun.com, proxy
