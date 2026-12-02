@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/ip/reject.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: reject; rules: 777
+# Type: main; policy: reject; rules: 778
 ip-cidr, 10.72.25.0/24, reject
 ip-cidr, 39.107.15.115/32, reject
 ip-cidr, 47.89.59.182/32, reject
@@ -474,6 +474,7 @@ ip-cidr, 151.243.18.53/32, reject
 ip-cidr, 153.3.3.226/32, reject
 ip-cidr, 153.153.159.218/32, reject
 ip-cidr, 153.153.176.106/32, reject
+ip-cidr, 154.7.80.158/32, reject
 ip-cidr, 154.199.255.184/32, reject
 ip-cidr, 154.204.32.99/32, reject
 ip-cidr, 154.223.16.232/32, reject

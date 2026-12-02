@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/domainset/download.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 1969
+# Type: main; policy: direct; rules: 1971
 host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, direct
 host-suffix, gcr.io, direct
 host, ghp.ci, direct
@@ -367,6 +367,7 @@ host, dl.circleci.com, direct
 host, dl.l.google.com, direct
 host, dl.snipaste.com, direct
 host, dl.vanadium.app, direct
+host, download.cue.im, direct
 host, dw.uptodown.net, direct
 host-suffix, dyn.riotcdn.net, direct
 host-suffix, edge.kernel.org, direct
@@ -874,6 +875,7 @@ host, pkg.cloudflare.com, direct
 host, pkgs.tailscale.com, direct
 host, registry.npmjs.com, direct
 host, registry.npmjs.org, direct
+host, releases.astral.sh, direct
 host, repo.ialab.dsu.edu, direct
 host, repo.sleeping.town, direct
 host, repo2.shinjiru.com, direct

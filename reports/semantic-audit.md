@@ -1,23 +1,23 @@
 # Quantumult X Sukka semantic audit
 
 - Sources: 69
-- Native filter rules: 407820
+- Native filter rules: 406922
 - Removed Sukka markers: 2
 - Removed duplicate rules: 1
 - Deferred IP rules: 52
 - URL rewrite rules: 179
-- Unsupported no-resolve options: 623
+- Unsupported no-resolve options: 754
 
 | Source | Policy | Rules | Deferred IP | Rewrite |
 | --- | --- | ---: | ---: | ---: |
 | `domainset/apple_cdn` | `direct` | 160 | 0 | 0 |
-| `domainset/cdn` | `direct` | 4697 | 0 | 0 |
-| `domainset/download` | `direct` | 1969 | 0 | 0 |
+| `domainset/cdn` | `direct` | 4699 | 0 | 0 |
+| `domainset/download` | `direct` | 1971 | 0 | 0 |
 | `domainset/game-download` | `direct` | 53 | 0 | 0 |
 | `domainset/icloud_private_relay` | `reject` | 7 | 0 | 0 |
-| `domainset/reject` | `reject` | 149019 | 0 | 0 |
-| `domainset/reject_extra` | `reject` | 94184 | 0 | 0 |
-| `domainset/reject_phishing` | `reject` | 141775 | 0 | 0 |
+| `domainset/reject` | `reject` | 149025 | 0 | 0 |
+| `domainset/reject_extra` | `reject` | 95481 | 0 | 0 |
+| `domainset/reject_phishing` | `reject` | 141619 | 0 | 0 |
 | `domainset/speedtest` | `direct` | 3517 | 0 | 0 |
 | `non_ip/ai` | `proxy` | 60 | 0 | 0 |
 | `non_ip/apple_cdn` | `direct` | 0 | 0 | 0 |
@@ -30,7 +30,7 @@
 | `non_ip/domestic` | `direct` | 876 | 0 | 0 |
 | `non_ip/download` | `direct` | 10 | 0 | 0 |
 | `non_ip/gitlab` | `proxy` | 2 | 0 | 0 |
-| `non_ip/global` | `proxy` | 1278 | 0 | 0 |
+| `non_ip/global` | `proxy` | 1279 | 0 | 0 |
 | `non_ip/global_plus` | `proxy` | 0 | 0 | 0 |
 | `non_ip/lan` | `direct` | 50 | 0 | 0 |
 | `non_ip/microsoft` | `proxy` | 84 | 0 | 0 |
@@ -57,17 +57,17 @@
 | `non_ip/stream_tw` | `proxy` | 38 | 0 | 0 |
 | `non_ip/stream_us` | `proxy` | 52 | 0 | 0 |
 | `non_ip/telegram` | `proxy` | 15 | 0 | 0 |
-| `non_ip/domestic_cdn` | `proxy` | 33 | 0 | 0 |
-| `ip/ai` | `proxy` | 443 | 0 | 0 |
+| `non_ip/domestic_cdn` | `proxy` | 36 | 0 | 0 |
+| `ip/ai` | `proxy` | 574 | 0 | 0 |
 | `ip/apple_services` | `proxy` | 10 | 0 | 0 |
 | `ip/cdn` | `direct` | 3 | 0 | 0 |
-| `ip/china_ip` | `direct` | 3888 | 0 | 0 |
-| `ip/china_ip_ipv6` | `direct` | 3444 | 0 | 0 |
+| `ip/china_ip` | `direct` | 3878 | 0 | 0 |
+| `ip/china_ip_ipv6` | `direct` | 1269 | 0 | 0 |
 | `ip/domestic` | `direct` | 2 | 0 | 0 |
 | `ip/download` | `direct` | 11 | 0 | 0 |
 | `ip/lan` | `direct` | 11 | 0 | 0 |
 | `ip/neteasemusic` | `direct` | 17 | 0 | 0 |
-| `ip/reject` | `reject` | 777 | 0 | 0 |
+| `ip/reject` | `reject` | 778 | 0 | 0 |
 | `ip/stream` | `proxy` | 19 | 0 | 0 |
 | `ip/stream_biliintl` | `proxy` | 0 | 0 | 0 |
 | `ip/stream_eu` | `proxy` | 0 | 0 | 0 |
