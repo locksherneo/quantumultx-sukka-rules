@@ -1,7 +1,7 @@
 # Quantumult X Sukka semantic audit
 
 - Sources: 69
-- Native filter rules: 406922
+- Native filter rules: 406635
 - Removed Sukka markers: 2
 - Removed duplicate rules: 1
 - Deferred IP rules: 52
@@ -15,10 +15,10 @@
 | `domainset/download` | `direct` | 1971 | 0 | 0 |
 | `domainset/game-download` | `direct` | 53 | 0 | 0 |
 | `domainset/icloud_private_relay` | `reject` | 7 | 0 | 0 |
-| `domainset/reject` | `reject` | 149025 | 0 | 0 |
-| `domainset/reject_extra` | `reject` | 95481 | 0 | 0 |
-| `domainset/reject_phishing` | `reject` | 141619 | 0 | 0 |
-| `domainset/speedtest` | `direct` | 3517 | 0 | 0 |
+| `domainset/reject` | `reject` | 148918 | 0 | 0 |
+| `domainset/reject_extra` | `reject` | 95419 | 0 | 0 |
+| `domainset/reject_phishing` | `reject` | 141466 | 0 | 0 |
+| `domainset/speedtest` | `direct` | 3520 | 0 | 0 |
 | `non_ip/ai` | `proxy` | 60 | 0 | 0 |
 | `non_ip/apple_cdn` | `direct` | 0 | 0 | 0 |
 | `non_ip/apple_cn` | `direct` | 10 | 0 | 0 |
@@ -27,7 +27,7 @@
 | `non_ip/cdn` | `direct` | 86 | 0 | 0 |
 | `non_ip/cloudmounter` | `proxy` | 1 | 0 | 0 |
 | `non_ip/direct` | `direct` | 184 | 0 | 0 |
-| `non_ip/domestic` | `direct` | 876 | 0 | 0 |
+| `non_ip/domestic` | `direct` | 879 | 0 | 0 |
 | `non_ip/download` | `direct` | 10 | 0 | 0 |
 | `non_ip/gitlab` | `proxy` | 2 | 0 | 0 |
 | `non_ip/global` | `proxy` | 1279 | 0 | 0 |
@@ -57,12 +57,12 @@
 | `non_ip/stream_tw` | `proxy` | 38 | 0 | 0 |
 | `non_ip/stream_us` | `proxy` | 52 | 0 | 0 |
 | `non_ip/telegram` | `proxy` | 15 | 0 | 0 |
-| `non_ip/domestic_cdn` | `proxy` | 36 | 0 | 0 |
+| `non_ip/domestic_cdn` | `proxy` | 46 | 0 | 0 |
 | `ip/ai` | `proxy` | 574 | 0 | 0 |
 | `ip/apple_services` | `proxy` | 10 | 0 | 0 |
 | `ip/cdn` | `direct` | 3 | 0 | 0 |
-| `ip/china_ip` | `direct` | 3878 | 0 | 0 |
-| `ip/china_ip_ipv6` | `direct` | 1269 | 0 | 0 |
+| `ip/china_ip` | `direct` | 3880 | 0 | 0 |
+| `ip/china_ip_ipv6` | `direct` | 1286 | 0 | 0 |
 | `ip/domestic` | `direct` | 2 | 0 | 0 |
 | `ip/download` | `direct` | 11 | 0 | 0 |
 | `ip/lan` | `direct` | 11 | 0 | 0 |

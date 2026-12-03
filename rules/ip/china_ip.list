@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/ip/china_ip.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: CC BY-SA 2.0
-# Type: main; policy: direct; rules: 3878
+# Type: main; policy: direct; rules: 3880
 ip-cidr, 1.1.8.0/24, direct
 ip-cidr, 1.2.4.0/24, direct
 ip-cidr, 1.8.1.0/24, direct
@@ -1435,6 +1435,7 @@ ip-cidr, 106.230.0.0/16, direct
 ip-cidr, 107.148.6.0/24, direct
 ip-cidr, 107.151.212.0/24, direct
 ip-cidr, 107.190.229.0/24, direct
+ip-cidr, 108.165.28.0/22, direct
 ip-cidr, 109.244.0.0/16, direct
 ip-cidr, 110.6.0.0/15, direct
 ip-cidr, 110.16.0.0/14, direct
@@ -2343,6 +2344,7 @@ ip-cidr, 122.248.56.0/22, direct
 ip-cidr, 123.4.0.0/14, direct
 ip-cidr, 123.8.0.0/13, direct
 ip-cidr, 123.49.192.0/23, direct
+ip-cidr, 123.49.195.0/24, direct
 ip-cidr, 123.49.231.0/24, direct
 ip-cidr, 123.49.240.0/24, direct
 ip-cidr, 123.49.242.0/23, direct
