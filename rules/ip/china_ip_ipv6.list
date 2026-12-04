@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/ip/china_ip_ipv6.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 1286
+# Type: main; policy: direct; rules: 1284
 ip6-cidr, 2001:250::/30, direct
 ip6-cidr, 2001:254::/33, direct
 ip6-cidr, 2001:255::/32, direct
@@ -33,6 +33,7 @@ ip6-cidr, 2001:dc7:4000::/34, direct
 ip6-cidr, 2001:dc7:8000::/33, direct
 ip6-cidr, 2001:dd8:1::/48, direct
 ip6-cidr, 2001:dd9::/48, direct
+ip6-cidr, 2001:df1:2b40::/48, direct
 ip6-cidr, 2001:df5:7800::/48, direct
 ip6-cidr, 2001:4510:400::/40, direct
 ip6-cidr, 2001:4510:1480::/41, direct
@@ -355,7 +356,6 @@ ip6-cidr, 2404:c940::/48, direct
 ip6-cidr, 2404:e280::/47, direct
 ip6-cidr, 2404:e8c0::/32, direct
 ip6-cidr, 2404:eb80::/48, direct
-ip6-cidr, 2404:f4c0:f000::/44, direct
 ip6-cidr, 2405:80:10::/48, direct
 ip6-cidr, 2405:80:13::/48, direct
 ip6-cidr, 2405:6c0:1::/48, direct
@@ -1277,9 +1277,7 @@ ip6-cidr, 2a04:f580:9260::/48, direct
 ip6-cidr, 2a04:f580:9270::/48, direct
 ip6-cidr, 2a04:f580:9280::/48, direct
 ip6-cidr, 2a04:f580:9290::/48, direct
-ip6-cidr, 2a05:1085::/32, direct
 ip6-cidr, 2a06:9801:20::/48, direct
-ip6-cidr, 2a0c:b641:573::/48, direct
 ip6-cidr, 2a0e:aa06:49f::/48, direct
 ip6-cidr, 2a0e:b107:740::/44, direct
 ip6-cidr, 2c0f:f7a8:8011::/48, direct

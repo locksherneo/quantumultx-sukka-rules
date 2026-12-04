@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/non_ip/reject.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: reject; rules: 319
+# Type: main; policy: reject; rules: 317
 host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, reject
 host-suffix, data, reject
 host-suffix, api.bz, reject
@@ -67,7 +67,6 @@ host-suffix, lambda-ix.net, reject
 host-suffix, net.mydays.de, reject
 host-suffix, newzgames.com, reject
 host-suffix, notifysrv.com, reject
-host-suffix, p2ptun.qq.com, reject
 host-suffix, thecodeil.com, reject
 host-suffix, bright-sdk.com, reject
 host-suffix, brightdata.com, reject
@@ -76,7 +75,6 @@ host, dns2.q2cdn.com, reject
 host, hdns.ksyun.com, reject
 host, log.mmstat.com, reject
 host-suffix, mynextphone.io, reject
-host, tp2p.kg.qq.com, reject
 host-suffix, wakuwaku.ne.jp, reject
 host-suffix, advertising.com, reject
 host-suffix, cnzz.mmstat.com, reject
