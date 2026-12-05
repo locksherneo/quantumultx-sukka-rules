@@ -25,10 +25,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 4701,
+      "rules": 4704,
       "source": "domainset/cdn",
       "statistics": {
-        "source_rule_lines": 4701
+        "source_rule_lines": 4704
       }
     },
     {
@@ -77,10 +77,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 149228,
+      "rules": 149398,
       "source": "domainset/reject",
       "statistics": {
-        "source_rule_lines": 149228
+        "source_rule_lines": 149398
       }
     },
     {
@@ -103,10 +103,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 126219,
+      "rules": 125970,
       "source": "domainset/reject_phishing",
       "statistics": {
-        "source_rule_lines": 126219
+        "source_rule_lines": 125970
       }
     },
     {
@@ -745,10 +745,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 46,
+      "rules": 47,
       "source": "non_ip/domestic_cdn",
       "statistics": {
-        "source_rule_lines": 46
+        "source_rule_lines": 47
       }
     },
     {
@@ -813,10 +813,10 @@
       "policy": "direct",
       "recovered_domains": 1,
       "rewrite": 0,
-      "rules": 3880,
+      "rules": 3879,
       "source": "ip/china_ip",
       "statistics": {
-        "source_rule_lines": 3881
+        "source_rule_lines": 3880
       }
     },
     {
@@ -826,10 +826,10 @@
       "policy": "direct",
       "recovered_domains": 1,
       "rewrite": 0,
-      "rules": 1284,
+      "rules": 1287,
       "source": "ip/china_ip_ipv6",
       "statistics": {
-        "source_rule_lines": 1285
+        "source_rule_lines": 1288
       }
     },
     {
@@ -1097,13 +1097,13 @@
     }
   ],
   "successful_sources": 69,
-  "total_rules": 655620,
+  "total_rules": 655547,
   "totals": {
     "duplicates_removed": 1,
     "markers_removed": 2,
     "no_resolve_not_supported": 772,
     "reject_action_normalized": 2,
-    "source_rule_lines": 656008,
+    "source_rule_lines": 655935,
     "unsupported_and": 54,
     "unsupported_dest_port": 1,
     "unsupported_process_name": 75,
