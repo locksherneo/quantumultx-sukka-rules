@@ -77,10 +77,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 149498,
+      "rules": 149446,
       "source": "domainset/reject",
       "statistics": {
-        "source_rule_lines": 149498
+        "source_rule_lines": 149446
       }
     },
     {
@@ -90,10 +90,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 359241,
+      "rules": 359253,
       "source": "domainset/reject_extra",
       "statistics": {
-        "source_rule_lines": 359241
+        "source_rule_lines": 359253
       }
     },
     {
@@ -103,10 +103,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 125939,
+      "rules": 125736,
       "source": "domainset/reject_phishing",
       "statistics": {
-        "source_rule_lines": 125939
+        "source_rule_lines": 125736
       }
     },
     {
@@ -1097,13 +1097,13 @@
     }
   ],
   "successful_sources": 69,
-  "total_rules": 655556,
+  "total_rules": 655313,
   "totals": {
     "duplicates_removed": 1,
     "markers_removed": 2,
     "no_resolve_not_supported": 779,
     "reject_action_normalized": 2,
-    "source_rule_lines": 655944,
+    "source_rule_lines": 655701,
     "unsupported_and": 54,
     "unsupported_dest_port": 1,
     "unsupported_process_name": 75,
