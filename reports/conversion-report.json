@@ -77,10 +77,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 148117,
+      "rules": 148312,
       "source": "domainset/reject",
       "statistics": {
-        "source_rule_lines": 148117
+        "source_rule_lines": 148312
       }
     },
     {
@@ -90,10 +90,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 362376,
+      "rules": 362326,
       "source": "domainset/reject_extra",
       "statistics": {
-        "source_rule_lines": 362376
+        "source_rule_lines": 362326
       }
     },
     {
@@ -103,10 +103,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 127860,
+      "rules": 129210,
       "source": "domainset/reject_phishing",
       "statistics": {
-        "source_rule_lines": 127860
+        "source_rule_lines": 129210
       }
     },
     {
@@ -765,11 +765,11 @@
       "policy": "proxy",
       "recovered_domains": 1,
       "rewrite": 0,
-      "rules": 844,
+      "rules": 866,
       "source": "ip/ai",
       "statistics": {
-        "no_resolve_not_supported": 843,
-        "source_rule_lines": 845
+        "no_resolve_not_supported": 865,
+        "source_rule_lines": 867
       }
     },
     {
@@ -813,10 +813,10 @@
       "policy": "direct",
       "recovered_domains": 1,
       "rewrite": 0,
-      "rules": 3875,
+      "rules": 3864,
       "source": "ip/china_ip",
       "statistics": {
-        "source_rule_lines": 3876
+        "source_rule_lines": 3865
       }
     },
     {
@@ -1096,13 +1096,13 @@
     }
   ],
   "successful_sources": 69,
-  "total_rules": 659503,
+  "total_rules": 661009,
   "totals": {
     "duplicates_removed": 1,
     "markers_removed": 1,
-    "no_resolve_not_supported": 1024,
+    "no_resolve_not_supported": 1046,
     "reject_action_normalized": 2,
-    "source_rule_lines": 659891,
+    "source_rule_lines": 661397,
     "unsupported_and": 54,
     "unsupported_dest_port": 1,
     "unsupported_process_name": 75,
