@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/non_ip/microsoft_cdn.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 51
+# Type: main; policy: direct; rules: 48
 host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, direct
 host-suffix, sdx.microsoft.com, direct
 host, res.cdn.office.net, direct
@@ -21,7 +21,6 @@ host-suffix, vz.download.prss.microsoft.com, direct
 host-suffix, lex.download.prss.microsoft.com, direct
 host-suffix, mbs.download.prss.microsoft.com, direct
 host-suffix, rsm.download.prss.microsoft.com, direct
-host-suffix, msdn.download.prss.microsoft.com, direct
 host-suffix, myvs.download.prss.microsoft.com, direct
 host-suffix, volic.download.prss.microsoft.com, direct
 host-suffix, lexuat.download.prss.microsoft.com, direct
@@ -29,7 +28,6 @@ host-suffix, oemsoc.download.prss.microsoft.com, direct
 host-suffix, vscode.download.prss.microsoft.com, direct
 host-suffix, windbg.download.prss.microsoft.com, direct
 host-suffix, download.visualstudio.microsoft.com, direct
-host-suffix, surface.download.prss.microsoft.com, direct
 host-suffix, cbdstest.download.prss.microsoft.com, direct
 host-suffix, software.download.prss.microsoft.com, direct
 host-suffix, surface.downloads.prss.microsoft.com, direct
@@ -48,7 +46,6 @@ host-suffix, itacademyuat.download.prss.microsoft.com, direct
 host-suffix, officemktuat.download.prss.microsoft.com, direct
 host-suffix, azurestackhub.download.prss.microsoft.com, direct
 host-suffix, dreamsparkuat.download.prss.microsoft.com, direct
-host-suffix, collaborateppe.download.prss.microsoft.com, direct
 host-suffix, mpnbenefitsrtl.download.prss.microsoft.com, direct
 host-suffix, azuremigratetest.download.prss.microsoft.com, direct
 host-suffix, azurestackhubuat.download.prss.microsoft.com, direct

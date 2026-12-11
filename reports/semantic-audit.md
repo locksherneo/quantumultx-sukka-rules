@@ -1,7 +1,7 @@
 # Quantumult X Sukka semantic audit
 
 - Sources: 69
-- Native filter rules: 661009
+- Native filter rules: 662640
 - Removed Sukka markers: 1
 - Removed duplicate rules: 1
 - Deferred IP rules: 52
@@ -15,10 +15,10 @@
 | `domainset/download` | `direct` | 1972 | 0 | 0 |
 | `domainset/game-download` | `direct` | 53 | 0 | 0 |
 | `domainset/icloud_private_relay` | `reject` | 7 | 0 | 0 |
-| `domainset/reject` | `reject` | 148312 | 0 | 0 |
-| `domainset/reject_extra` | `reject` | 362326 | 0 | 0 |
-| `domainset/reject_phishing` | `reject` | 129210 | 0 | 0 |
-| `domainset/speedtest` | `direct` | 3551 | 0 | 0 |
+| `domainset/reject` | `reject` | 148592 | 0 | 0 |
+| `domainset/reject_extra` | `reject` | 363552 | 0 | 0 |
+| `domainset/reject_phishing` | `reject` | 129322 | 0 | 0 |
+| `domainset/speedtest` | `direct` | 3562 | 0 | 0 |
 | `non_ip/ai` | `proxy` | 60 | 0 | 0 |
 | `non_ip/apple_cdn` | `direct` | 0 | 0 | 0 |
 | `non_ip/apple_cn` | `direct` | 10 | 0 | 0 |
@@ -34,7 +34,7 @@
 | `non_ip/global_plus` | `proxy` | 0 | 0 | 0 |
 | `non_ip/lan` | `direct` | 50 | 0 | 0 |
 | `non_ip/microsoft` | `proxy` | 84 | 0 | 0 |
-| `non_ip/microsoft_cdn` | `direct` | 51 | 0 | 0 |
+| `non_ip/microsoft_cdn` | `direct` | 48 | 0 | 0 |
 | `non_ip/my_direct` | `direct` | 2 | 0 | 0 |
 | `non_ip/my_git` | `proxy` | 8 | 0 | 0 |
 | `non_ip/my_plus` | `proxy` | 16 | 0 | 0 |
@@ -62,7 +62,7 @@
 | `ip/apple_services` | `proxy` | 10 | 0 | 0 |
 | `ip/cdn` | `direct` | 3 | 0 | 0 |
 | `ip/china_ip` | `direct` | 3864 | 0 | 0 |
-| `ip/china_ip_ipv6` | `direct` | 1287 | 0 | 0 |
+| `ip/china_ip_ipv6` | `direct` | 1292 | 0 | 0 |
 | `ip/domestic` | `direct` | 2 | 0 | 0 |
 | `ip/download` | `direct` | 11 | 0 | 0 |
 | `ip/lan` | `direct` | 11 | 0 | 0 |
