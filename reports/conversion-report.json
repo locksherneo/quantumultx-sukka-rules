@@ -77,10 +77,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 148750,
+      "rules": 148799,
       "source": "domainset/reject",
       "statistics": {
-        "source_rule_lines": 148750
+        "source_rule_lines": 148799
       }
     },
     {
@@ -90,10 +90,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 364254,
+      "rules": 364133,
       "source": "domainset/reject_extra",
       "statistics": {
-        "source_rule_lines": 364254
+        "source_rule_lines": 364133
       }
     },
     {
@@ -103,10 +103,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 128338,
+      "rules": 128198,
       "source": "domainset/reject_phishing",
       "statistics": {
-        "source_rule_lines": 128338
+        "source_rule_lines": 128198
       }
     },
     {
@@ -116,12 +116,12 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 3565,
+      "rules": 3566,
       "source": "domainset/speedtest",
       "statistics": {
         "duplicates_removed": 1,
         "markers_removed": 1,
-        "source_rule_lines": 3567
+        "source_rule_lines": 3568
       }
     },
     {
@@ -920,11 +920,11 @@
       "policy": "reject",
       "recovered_domains": 1,
       "rewrite": 0,
-      "rules": 781,
+      "rules": 780,
       "source": "ip/reject",
       "statistics": {
         "no_resolve_not_supported": 42,
-        "source_rule_lines": 782
+        "source_rule_lines": 781
       }
     },
     {
@@ -1096,13 +1096,13 @@
     }
   ],
   "successful_sources": 69,
-  "total_rules": 662505,
+  "total_rules": 662293,
   "totals": {
     "duplicates_removed": 1,
     "markers_removed": 1,
     "no_resolve_not_supported": 1034,
     "reject_action_normalized": 2,
-    "source_rule_lines": 662893,
+    "source_rule_lines": 662681,
     "unsupported_and": 54,
     "unsupported_dest_port": 1,
     "unsupported_process_name": 75,

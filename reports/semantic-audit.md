@@ -1,7 +1,7 @@
 # Quantumult X Sukka semantic audit
 
 - Sources: 69
-- Native filter rules: 662505
+- Native filter rules: 662293
 - Removed Sukka markers: 1
 - Removed duplicate rules: 1
 - Deferred IP rules: 52
@@ -15,10 +15,10 @@
 | `domainset/download` | `direct` | 1972 | 0 | 0 |
 | `domainset/game-download` | `direct` | 53 | 0 | 0 |
 | `domainset/icloud_private_relay` | `reject` | 7 | 0 | 0 |
-| `domainset/reject` | `reject` | 148750 | 0 | 0 |
-| `domainset/reject_extra` | `reject` | 364254 | 0 | 0 |
-| `domainset/reject_phishing` | `reject` | 128338 | 0 | 0 |
-| `domainset/speedtest` | `direct` | 3565 | 0 | 0 |
+| `domainset/reject` | `reject` | 148799 | 0 | 0 |
+| `domainset/reject_extra` | `reject` | 364133 | 0 | 0 |
+| `domainset/reject_phishing` | `reject` | 128198 | 0 | 0 |
+| `domainset/speedtest` | `direct` | 3566 | 0 | 0 |
 | `non_ip/ai` | `proxy` | 60 | 0 | 0 |
 | `non_ip/apple_cdn` | `direct` | 0 | 0 | 0 |
 | `non_ip/apple_cn` | `direct` | 10 | 0 | 0 |
@@ -67,7 +67,7 @@
 | `ip/download` | `direct` | 11 | 0 | 0 |
 | `ip/lan` | `direct` | 11 | 0 | 0 |
 | `ip/neteasemusic` | `direct` | 17 | 0 | 0 |
-| `ip/reject` | `reject` | 781 | 0 | 0 |
+| `ip/reject` | `reject` | 780 | 0 | 0 |
 | `ip/stream` | `proxy` | 19 | 0 | 0 |
 | `ip/stream_biliintl` | `proxy` | 0 | 0 | 0 |
 | `ip/stream_eu` | `proxy` | 0 | 0 | 0 |
