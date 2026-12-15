@@ -2,10 +2,9 @@
 # Source: https://ruleset.skk.moe/List/non_ip/stream_us.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: proxy; rules: 52
+# Type: main; policy: proxy; rules: 49
 host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
 host-suffix, fox.com, proxy
-host-suffix, hulu.jp, proxy
 host-suffix, hulu.tv, proxy
 host-suffix, hulu.us, proxy
 host-suffix, sho.com, proxy
@@ -16,7 +15,6 @@ host-suffix, pluto.tv, proxy
 host, vudu.com, proxy
 host-suffix, dnitv.com, proxy
 host-suffix, foxdcg.com, proxy
-host-suffix, happyon.jp, proxy
 host-suffix, huluim.com, proxy
 host, tubitv.com, proxy
 host-suffix, uplynk.com, proxy
@@ -26,7 +24,6 @@ host-suffix, showtime.com, proxy
 host-suffix, cbsivideo.com, proxy
 host-suffix, disco-api.com, proxy
 host-suffix, encoretvb.com, proxy
-host-suffix, hjholdings.jp, proxy
 host-suffix, peacocktv.com, proxy
 host-suffix, cbsaavideo.com, proxy
 host-suffix, hulustream.com, proxy
