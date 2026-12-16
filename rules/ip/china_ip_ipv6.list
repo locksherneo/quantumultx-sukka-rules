@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/ip/china_ip_ipv6.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 1291
+# Type: main; policy: direct; rules: 1293
 ip6-cidr, 2001:250::/30, direct
 ip6-cidr, 2001:254::/33, direct
 ip6-cidr, 2001:255::/32, direct
@@ -63,6 +63,7 @@ ip6-cidr, 2400:7fc0:a000::/36, direct
 ip6-cidr, 2400:7fc0:bb00::/40, direct
 ip6-cidr, 2400:7fc0:c000::/36, direct
 ip6-cidr, 2400:8200::/32, direct
+ip6-cidr, 2400:89c0:1013::/48, direct
 ip6-cidr, 2400:89c0:1050::/46, direct
 ip6-cidr, 2400:89c0:1130::/44, direct
 ip6-cidr, 2400:89c0:1150::/48, direct
@@ -109,6 +110,7 @@ ip6-cidr, 2400:a860:1::/48, direct
 ip6-cidr, 2400:a860:2::/47, direct
 ip6-cidr, 2400:a860:4::/46, direct
 ip6-cidr, 2400:a860:8::/47, direct
+ip6-cidr, 2400:a860:a::/48, direct
 ip6-cidr, 2400:a980::/29, direct
 ip6-cidr, 2400:ae00:1981::/48, direct
 ip6-cidr, 2400:b200::/32, direct
