@@ -12,10 +12,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 160,
+      "rules": 159,
       "source": "domainset/apple_cdn",
       "statistics": {
-        "source_rule_lines": 160
+        "source_rule_lines": 159
       }
     },
     {
@@ -25,10 +25,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 4704,
+      "rules": 4703,
       "source": "domainset/cdn",
       "statistics": {
-        "source_rule_lines": 4704
+        "source_rule_lines": 4703
       }
     },
     {
@@ -38,10 +38,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 1972,
+      "rules": 1971,
       "source": "domainset/download",
       "statistics": {
-        "source_rule_lines": 1972
+        "source_rule_lines": 1971
       }
     },
     {
@@ -51,10 +51,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 53,
+      "rules": 52,
       "source": "domainset/game-download",
       "statistics": {
-        "source_rule_lines": 53
+        "source_rule_lines": 52
       }
     },
     {
@@ -64,10 +64,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 7,
+      "rules": 6,
       "source": "domainset/icloud_private_relay",
       "statistics": {
-        "source_rule_lines": 7
+        "source_rule_lines": 6
       }
     },
     {
@@ -77,10 +77,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 151572,
+      "rules": 151653,
       "source": "domainset/reject",
       "statistics": {
-        "source_rule_lines": 151572
+        "source_rule_lines": 151653
       }
     },
     {
@@ -90,10 +90,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 364097,
+      "rules": 365064,
       "source": "domainset/reject_extra",
       "statistics": {
-        "source_rule_lines": 364097
+        "source_rule_lines": 365064
       }
     },
     {
@@ -103,10 +103,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 128984,
+      "rules": 129481,
       "source": "domainset/reject_phishing",
       "statistics": {
-        "source_rule_lines": 128984
+        "source_rule_lines": 129481
       }
     },
     {
@@ -119,9 +119,8 @@
       "rules": 3568,
       "source": "domainset/speedtest",
       "statistics": {
-        "duplicates_removed": 1,
         "markers_removed": 1,
-        "source_rule_lines": 3570
+        "source_rule_lines": 3569
       }
     },
     {
@@ -135,10 +134,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 60,
+      "rules": 59,
       "source": "non_ip/ai",
       "statistics": {
-        "source_rule_lines": 61,
+        "source_rule_lines": 60,
         "url_regex_policy_unsupported": 1
       }
     },
@@ -162,10 +161,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 10,
+      "rules": 9,
       "source": "non_ip/apple_cn",
       "statistics": {
-        "source_rule_lines": 10
+        "source_rule_lines": 9
       }
     },
     {
@@ -175,10 +174,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 6,
+      "rules": 5,
       "source": "non_ip/apple_intelligence",
       "statistics": {
-        "source_rule_lines": 6
+        "source_rule_lines": 5
       }
     },
     {
@@ -188,21 +187,21 @@
           "IP-CIDR,17.0.0.0/8,no-resolve"
         ],
         "unsupported_process_name": [
-          "PROCESS-NAME,com.apple.geod",
-          "PROCESS-NAME,mapspushd",
-          "PROCESS-NAME,com.apple.Maps",
-          "PROCESS-NAME,apsd"
+          "PROCESS-NAME,CoreLocationAgent",
+          "PROCESS-NAME,WeatherWidget",
+          "PROCESS-NAME,apsd",
+          "PROCESS-NAME,com.apple.Maps"
         ]
       },
       "license": "AGPL-3.0",
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 17,
+      "rules": 16,
       "source": "non_ip/apple_services",
       "statistics": {
         "no_resolve_not_supported": 1,
-        "source_rule_lines": 26,
+        "source_rule_lines": 25,
         "unsupported_process_name": 8
       }
     },
@@ -213,10 +212,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 86,
+      "rules": 85,
       "source": "non_ip/cdn",
       "statistics": {
-        "source_rule_lines": 86
+        "source_rule_lines": 85
       }
     },
     {
@@ -233,10 +232,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 1,
+      "rules": 0,
       "source": "non_ip/cloudmounter",
       "statistics": {
-        "source_rule_lines": 53,
+        "source_rule_lines": 52,
         "unsupported_and": 52
       }
     },
@@ -244,20 +243,20 @@
       "deferred_ip": 0,
       "issues": {
         "unsupported_process_name": [
-          "PROCESS-NAME,v2ray",
-          "PROCESS-NAME,xray",
-          "PROCESS-NAME,ss-local",
-          "PROCESS-NAME,clash"
+          "PROCESS-NAME,BaiduNetdisk_mac",
+          "PROCESS-NAME,BitComet",
+          "PROCESS-NAME,ClashX",
+          "PROCESS-NAME,DownloadService"
         ]
       },
       "license": "AGPL-3.0",
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 184,
+      "rules": 183,
       "source": "non_ip/direct",
       "statistics": {
-        "source_rule_lines": 220,
+        "source_rule_lines": 219,
         "unsupported_process_name": 36
       }
     },
@@ -268,10 +267,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 879,
+      "rules": 878,
       "source": "non_ip/domestic",
       "statistics": {
-        "source_rule_lines": 879
+        "source_rule_lines": 878
       }
     },
     {
@@ -285,10 +284,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 10,
+      "rules": 9,
       "source": "non_ip/download",
       "statistics": {
-        "source_rule_lines": 11,
+        "source_rule_lines": 10,
         "url_regex_policy_unsupported": 1
       }
     },
@@ -299,10 +298,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 2,
+      "rules": 1,
       "source": "non_ip/gitlab",
       "statistics": {
-        "source_rule_lines": 2
+        "source_rule_lines": 1
       }
     },
     {
@@ -312,10 +311,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 1279,
+      "rules": 1278,
       "source": "non_ip/global",
       "statistics": {
-        "source_rule_lines": 1279
+        "source_rule_lines": 1278
       }
     },
     {
@@ -338,10 +337,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 50,
+      "rules": 49,
       "source": "non_ip/lan",
       "statistics": {
-        "source_rule_lines": 50
+        "source_rule_lines": 49
       }
     },
     {
@@ -351,10 +350,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 84,
+      "rules": 83,
       "source": "non_ip/microsoft",
       "statistics": {
-        "source_rule_lines": 84
+        "source_rule_lines": 83
       }
     },
     {
@@ -369,10 +368,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 48,
+      "rules": 47,
       "source": "non_ip/microsoft_cdn",
       "statistics": {
-        "source_rule_lines": 50,
+        "source_rule_lines": 49,
         "url_regex_policy_unsupported": 2
       }
     },
@@ -387,10 +386,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 2,
+      "rules": 1,
       "source": "non_ip/my_direct",
       "statistics": {
-        "source_rule_lines": 3,
+        "source_rule_lines": 2,
         "unsupported_process_name": 1
       }
     },
@@ -401,10 +400,23 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 8,
+      "rules": 7,
       "source": "non_ip/my_git",
       "statistics": {
-        "source_rule_lines": 8
+        "source_rule_lines": 7
+      }
+    },
+    {
+      "deferred_ip": 0,
+      "issues": {},
+      "license": "AGPL-3.0",
+      "policy": "proxy",
+      "recovered_domains": 0,
+      "rewrite": 0,
+      "rules": 15,
+      "source": "non_ip/my_plus",
+      "statistics": {
+        "source_rule_lines": 15
       }
     },
     {
@@ -415,22 +427,9 @@
       "recovered_domains": 0,
       "rewrite": 0,
       "rules": 16,
-      "source": "non_ip/my_plus",
-      "statistics": {
-        "source_rule_lines": 16
-      }
-    },
-    {
-      "deferred_ip": 0,
-      "issues": {},
-      "license": "AGPL-3.0",
-      "policy": "proxy",
-      "recovered_domains": 0,
-      "rewrite": 0,
-      "rules": 17,
       "source": "non_ip/my_proxy",
       "statistics": {
-        "source_rule_lines": 17
+        "source_rule_lines": 16
       }
     },
     {
@@ -443,20 +442,20 @@
           "DEST-PORT,7680"
         ],
         "unsupported_process_name": [
-          "PROCESS-NAME,Tencent Lemon",
-          "PROCESS-NAME,LemonMonitor",
+          "PROCESS-NAME,LemonAgent",
           "PROCESS-NAME,LemonDaemon",
-          "PROCESS-NAME,LemonAgent"
+          "PROCESS-NAME,LemonMonitor",
+          "PROCESS-NAME,LemonService"
         ]
       },
       "license": "AGPL-3.0",
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 49,
+      "rules": 48,
       "source": "non_ip/my_reject",
       "statistics": {
-        "source_rule_lines": 56,
+        "source_rule_lines": 55,
         "unsupported_and": 1,
         "unsupported_dest_port": 1,
         "unsupported_process_name": 5
@@ -469,10 +468,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 13,
+      "rules": 12,
       "source": "non_ip/my_tw",
       "statistics": {
-        "source_rule_lines": 13
+        "source_rule_lines": 12
       }
     },
     {
@@ -482,10 +481,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 7,
+      "rules": 6,
       "source": "non_ip/my_us",
       "statistics": {
-        "source_rule_lines": 7
+        "source_rule_lines": 6
       }
     },
     {
@@ -495,10 +494,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 5,
+      "rules": 4,
       "source": "non_ip/neteasemusic",
       "statistics": {
-        "source_rule_lines": 5
+        "source_rule_lines": 4
       }
     },
     {
@@ -508,11 +507,11 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 32,
+      "rules": 31,
       "source": "non_ip/reject-drop",
       "statistics": {
         "reject_action_normalized": 1,
-        "source_rule_lines": 32
+        "source_rule_lines": 31
       }
     },
     {
@@ -526,11 +525,11 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 51,
+      "rules": 50,
       "source": "non_ip/reject-no-drop",
       "statistics": {
         "reject_action_normalized": 1,
-        "source_rule_lines": 52,
+        "source_rule_lines": 51,
         "unsupported_and": 1
       }
     },
@@ -541,10 +540,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 176,
-      "rules": 1,
+      "rules": 0,
       "source": "non_ip/reject-url-regex",
       "statistics": {
-        "source_rule_lines": 177,
+        "source_rule_lines": 176,
         "url_regex_moved_to_rewrite": 176
       }
     },
@@ -562,11 +561,11 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 3,
-      "rules": 324,
+      "rules": 323,
       "source": "non_ip/reject",
       "statistics": {
         "no_resolve_not_supported": 51,
-        "source_rule_lines": 378,
+        "source_rule_lines": 377,
         "url_regex_moved_to_rewrite": 3
       }
     },
@@ -575,18 +574,18 @@
       "issues": {
         "unsupported_process_name": [
           "PROCESS-NAME,SogouInput",
-          "PROCESS-NAME,SogouTaskManager",
-          "PROCESS-NAME,SogouServices"
+          "PROCESS-NAME,SogouServices",
+          "PROCESS-NAME,SogouTaskManager"
         ]
       },
       "license": "AGPL-3.0",
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 12,
+      "rules": 11,
       "source": "non_ip/sogouinput",
       "statistics": {
-        "source_rule_lines": 15,
+        "source_rule_lines": 14,
         "unsupported_process_name": 3
       }
     },
@@ -595,19 +594,19 @@
       "issues": {
         "unsupported_process_name": [
           "PROCESS-NAME,com.amazon.avod.thirdpartyclient",
-          "PROCESS-NAME,tv",
-          "PROCESS-NAME,music",
-          "PROCESS-NAME,com.bstar.intl"
+          "PROCESS-NAME,com.bstar.intl",
+          "PROCESS-NAME,com.hktve.viutv",
+          "PROCESS-NAME,com.hulu.plus"
         ]
       },
       "license": "AGPL-3.0",
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 325,
+      "rules": 324,
       "source": "non_ip/stream",
       "statistics": {
-        "source_rule_lines": 339,
+        "source_rule_lines": 338,
         "unsupported_process_name": 14
       }
     },
@@ -636,30 +635,30 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 11,
+      "rules": 10,
       "source": "non_ip/stream_eu",
       "statistics": {
-        "source_rule_lines": 11
+        "source_rule_lines": 10
       }
     },
     {
       "deferred_ip": 0,
       "issues": {
         "unsupported_process_name": [
+          "PROCESS-NAME,com.bstar.intl",
+          "PROCESS-NAME,com.hktve.viutv",
           "PROCESS-NAME,com.viu.pad",
-          "PROCESS-NAME,com.viu.phone",
-          "PROCESS-NAME,com.vuclip.viu",
-          "PROCESS-NAME,com.hktve.viutv"
+          "PROCESS-NAME,com.viu.phone"
         ]
       },
       "license": "AGPL-3.0",
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 32,
+      "rules": 31,
       "source": "non_ip/stream_hk",
       "statistics": {
-        "source_rule_lines": 37,
+        "source_rule_lines": 36,
         "unsupported_process_name": 5
       }
     },
@@ -670,10 +669,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 28,
+      "rules": 27,
       "source": "non_ip/stream_jp",
       "statistics": {
-        "source_rule_lines": 28
+        "source_rule_lines": 27
       }
     },
     {
@@ -683,10 +682,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 4,
+      "rules": 3,
       "source": "non_ip/stream_kr",
       "statistics": {
-        "source_rule_lines": 4
+        "source_rule_lines": 3
       }
     },
     {
@@ -700,10 +699,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 38,
+      "rules": 37,
       "source": "non_ip/stream_tw",
       "statistics": {
-        "source_rule_lines": 39,
+        "source_rule_lines": 38,
         "unsupported_process_name": 1
       }
     },
@@ -718,10 +717,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 49,
+      "rules": 48,
       "source": "non_ip/stream_us",
       "statistics": {
-        "source_rule_lines": 50,
+        "source_rule_lines": 49,
         "unsupported_process_name": 1
       }
     },
@@ -732,10 +731,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 15,
+      "rules": 14,
       "source": "non_ip/telegram",
       "statistics": {
-        "source_rule_lines": 15
+        "source_rule_lines": 14
       }
     },
     {
@@ -745,10 +744,10 @@
       "policy": "proxy",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 47,
+      "rules": 46,
       "source": "non_ip/domestic_cdn",
       "statistics": {
-        "source_rule_lines": 47
+        "source_rule_lines": 46
       }
     },
     {
@@ -763,13 +762,13 @@
       },
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 854,
       "source": "ip/ai",
       "statistics": {
         "no_resolve_not_supported": 853,
-        "source_rule_lines": 855
+        "source_rule_lines": 854
       }
     },
     {
@@ -784,13 +783,13 @@
       },
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 10,
       "source": "ip/apple_services",
       "statistics": {
         "no_resolve_not_supported": 10,
-        "source_rule_lines": 11
+        "source_rule_lines": 10
       }
     },
     {
@@ -798,12 +797,12 @@
       "issues": {},
       "license": "AGPL-3.0",
       "policy": "direct",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 3,
       "source": "ip/cdn",
       "statistics": {
-        "source_rule_lines": 4
+        "source_rule_lines": 3
       }
     },
     {
@@ -811,12 +810,12 @@
       "issues": {},
       "license": "CC BY-SA 2.0",
       "policy": "direct",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 3855,
+      "rules": 3854,
       "source": "ip/china_ip",
       "statistics": {
-        "source_rule_lines": 3856
+        "source_rule_lines": 3854
       }
     },
     {
@@ -824,12 +823,12 @@
       "issues": {},
       "license": "AGPL-3.0",
       "policy": "direct",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 1293,
+      "rules": 1292,
       "source": "ip/china_ip_ipv6",
       "statistics": {
-        "source_rule_lines": 1294
+        "source_rule_lines": 1292
       }
     },
     {
@@ -842,13 +841,13 @@
       },
       "license": "AGPL-3.0",
       "policy": "direct",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 2,
       "source": "ip/domestic",
       "statistics": {
         "no_resolve_not_supported": 2,
-        "source_rule_lines": 3
+        "source_rule_lines": 2
       }
     },
     {
@@ -863,13 +862,13 @@
       },
       "license": "AGPL-3.0",
       "policy": "direct",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 11,
       "source": "ip/download",
       "statistics": {
         "no_resolve_not_supported": 11,
-        "source_rule_lines": 12
+        "source_rule_lines": 11
       }
     },
     {
@@ -877,12 +876,12 @@
       "issues": {},
       "license": "AGPL-3.0",
       "policy": "direct",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 11,
       "source": "ip/lan",
       "statistics": {
-        "source_rule_lines": 12
+        "source_rule_lines": 11
       }
     },
     {
@@ -897,13 +896,13 @@
       },
       "license": "AGPL-3.0",
       "policy": "direct",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 17,
       "source": "ip/neteasemusic",
       "statistics": {
         "no_resolve_not_supported": 17,
-        "source_rule_lines": 18
+        "source_rule_lines": 17
       }
     },
     {
@@ -918,13 +917,13 @@
       },
       "license": "AGPL-3.0",
       "policy": "reject",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 780,
       "source": "ip/reject",
       "statistics": {
         "no_resolve_not_supported": 42,
-        "source_rule_lines": 781
+        "source_rule_lines": 780
       }
     },
     {
@@ -939,13 +938,13 @@
       },
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 19,
       "source": "ip/stream",
       "statistics": {
         "no_resolve_not_supported": 19,
-        "source_rule_lines": 20
+        "source_rule_lines": 19
       }
     },
     {
@@ -966,78 +965,66 @@
       "issues": {},
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 0,
       "source": "ip/stream_eu",
-      "statistics": {
-        "source_rule_lines": 1
-      }
+      "statistics": {}
     },
     {
       "deferred_ip": 0,
       "issues": {},
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 0,
       "source": "ip/stream_hk",
-      "statistics": {
-        "source_rule_lines": 1
-      }
+      "statistics": {}
     },
     {
       "deferred_ip": 0,
       "issues": {},
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 0,
       "source": "ip/stream_jp",
-      "statistics": {
-        "source_rule_lines": 1
-      }
+      "statistics": {}
     },
     {
       "deferred_ip": 0,
       "issues": {},
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 0,
       "source": "ip/stream_kr",
-      "statistics": {
-        "source_rule_lines": 1
-      }
+      "statistics": {}
     },
     {
       "deferred_ip": 0,
       "issues": {},
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 0,
       "source": "ip/stream_tw",
-      "statistics": {
-        "source_rule_lines": 1
-      }
+      "statistics": {}
     },
     {
       "deferred_ip": 0,
       "issues": {},
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 0,
       "source": "ip/stream_us",
-      "statistics": {
-        "source_rule_lines": 1
-      }
+      "statistics": {}
     },
     {
       "deferred_ip": 0,
@@ -1051,13 +1038,13 @@
       },
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 14,
+      "rules": 13,
       "source": "ip/telegram",
       "statistics": {
-        "no_resolve_not_supported": 14,
-        "source_rule_lines": 15
+        "no_resolve_not_supported": 13,
+        "source_rule_lines": 13
       }
     },
     {
@@ -1065,12 +1052,12 @@
       "issues": {},
       "license": "AGPL-3.0",
       "policy": "proxy",
-      "recovered_domains": 1,
+      "recovered_domains": 0,
       "rewrite": 0,
       "rules": 5,
       "source": "ip/telegram_asn",
       "statistics": {
-        "source_rule_lines": 6
+        "source_rule_lines": 5
       }
     },
     {
@@ -1096,13 +1083,12 @@
     }
   ],
   "successful_sources": 69,
-  "total_rules": 665813,
+  "total_rules": 667314,
   "totals": {
-    "duplicates_removed": 1,
     "markers_removed": 1,
-    "no_resolve_not_supported": 1034,
+    "no_resolve_not_supported": 1033,
     "reject_action_normalized": 2,
-    "source_rule_lines": 666201,
+    "source_rule_lines": 667682,
     "unsupported_and": 54,
     "unsupported_dest_port": 1,
     "unsupported_process_name": 75,

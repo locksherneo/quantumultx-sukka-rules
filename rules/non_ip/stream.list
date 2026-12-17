@@ -2,8 +2,7 @@
 # Source: https://ruleset.skk.moe/List/non_ip/stream.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: proxy; rules: 325
-host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, proxy
+# Type: main; policy: proxy; rules: 324
 host-suffix, iq.com, proxy
 host-suffix, kfs.io, proxy
 host-suffix, my5.tv, proxy
@@ -265,66 +264,66 @@ host, upos-bstar1-mirrorakam.akamaized.net, proxy
 host-suffix, dca-ll-livedazn-dznlivejp.s.llnwi.net, proxy
 host, chuangcachecdnoversea-tw.inter.ptqy.gitv.tv, proxy
 host, 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com, proxy
-host-keyword, avoddashs, proxy
-host-keyword, bbcfmt, proxy
-host-keyword, uk-live, proxy
-host-keyword, voddazn, proxy
-host-keyword, jooxweb-api, proxy
-host-keyword, nowtv100, proxy
-host-keyword, rthklive, proxy
-host-keyword, netflixdnstest, proxy
-host-keyword, dualstack.apiproxy-, proxy
-host-keyword, dualstack.ichnaea-web-, proxy
-host-keyword, apiproxy-device-prod-nlb-, proxy
 host-keyword, -spotify-com, proxy
 host-keyword, -tiktokcdn-com, proxy
+host-keyword, apiproxy-device-prod-nlb-, proxy
+host-keyword, avoddashs, proxy
+host-keyword, bbcfmt, proxy
+host-keyword, dualstack.apiproxy-, proxy
+host-keyword, dualstack.ichnaea-web-, proxy
+host-keyword, jooxweb-api, proxy
+host-keyword, netflixdnstest, proxy
+host-keyword, nowtv100, proxy
+host-keyword, rthklive, proxy
 host-keyword, tvbanywhere, proxy
+host-keyword, uk-live, proxy
+host-keyword, voddazn, proxy
+user-agent, *Spotify*, proxy
 user-agent, AbemaTV*, proxy
-user-agent, InstantVideo.US*, proxy
-user-agent, Prime Video*, proxy
 user-agent, All4*, proxy
-user-agent, AppleTV*, proxy
-user-agent, com.apple.tv*, proxy
 user-agent, Anime*, proxy
+user-agent, AppleTV*, proxy
+user-agent, Argo*, proxy
 user-agent, BBCiPlayer*, proxy
 user-agent, DAZN*, proxy
+user-agent, DPlus*, proxy
 user-agent, Deezer*, proxy
 user-agent, Disney+*, proxy
-user-agent, DPlus*, proxy
-user-agent, discovery+*, proxy
-user-agent, encoreTVB*, proxy
-user-agent, TVer-Release*, proxy
 user-agent, FOX NOW*, proxy
 user-agent, FOXPlus*, proxy
 user-agent, HBO NOW*, proxy
 user-agent, HBOMAX*, proxy
+user-agent, HWTVMobile*, proxy
 user-agent, Himalaya*, proxy
 user-agent, Hulu*, proxy
-user-agent, HWTVMobile*, proxy
 user-agent, ITV_Player*, proxy
+user-agent, InstantVideo.US*, proxy
 user-agent, JOOX*, proxy
-user-agent, WeMusic*, proxy
-user-agent, com.kktv.ios.kktv*, proxy
 user-agent, KKTV*, proxy
 user-agent, LINE TV*, proxy
 user-agent, My5*, proxy
-user-agent, mytv*, proxy
-user-agent, Argo*, proxy
 user-agent, Naver TV*, proxy
 user-agent, Niconico*, proxy
 user-agent, Overcast*, proxy
-user-agent, PPlus*, proxy
 user-agent, PBS*, proxy
-user-agent, PeacockMobile*, proxy
+user-agent, PPlus*, proxy
 user-agent, Pandora*, proxy
+user-agent, PeacockMobile*, proxy
+user-agent, Prime Video*, proxy
 user-agent, SoundCloud*, proxy
-user-agent, *Spotify*, proxy
-user-agent, TaiwanGood*, proxy
 user-agent, TIDAL*, proxy
+user-agent, TVer-Release*, proxy
+user-agent, TaiwanGood*, proxy
 user-agent, TikTok*, proxy
 user-agent, Viu*, proxy
+user-agent, WeMusic*, proxy
 user-agent, WeTV*, proxy
-user-agent, com.google.ios.youtube*, proxy
 user-agent, YouTube*, proxy
-user-agent, com.google.ios.youtubemusic*, proxy
 user-agent, YouTubeMusic*, proxy
+user-agent, com.apple.tv*, proxy
+user-agent, com.google.ios.youtube*, proxy
+user-agent, com.google.ios.youtubemusic*, proxy
+user-agent, com.kktv.ios.kktv*, proxy
+user-agent, discovery+*, proxy
+user-agent, encoreTVB*, proxy
+user-agent, mytv*, proxy

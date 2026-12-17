@@ -2,8 +2,7 @@
 # Source: https://ruleset.skk.moe/List/non_ip/direct.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 184
-host, 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe, direct
+# Type: main; policy: direct; rules: 183
 host-suffix, lan, direct
 host-suffix, m2m, direct
 host-suffix, home, direct
@@ -178,12 +177,12 @@ host-suffix, classix-unlimited.co.uk, direct
 host, instant.arubanetworks.com, direct
 host, setmeup.arubanetworks.com, direct
 host-keyword, cnki.net, direct
-host-keyword, wanfangdata, direct
-host-keyword, pkulaw, direct
-host-keyword, westlawchina, direct
-host-keyword, readcube, direct
-host-keyword, sciencedirect, direct
-host-keyword, elsevier, direct
 host-keyword, deepdyve, direct
 host-keyword, els-cdn, direct
+host-keyword, elsevier, direct
+host-keyword, pkulaw, direct
+host-keyword, readcube, direct
+host-keyword, sciencedirect, direct
+host-keyword, wanfangdata, direct
+host-keyword, westlawchina, direct
 user-agent, %E8%BF%85%E9%9B%B7, direct
