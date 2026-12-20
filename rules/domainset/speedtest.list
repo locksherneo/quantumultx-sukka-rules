@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 3574
+# Type: main; policy: direct; rules: 3576
 host-suffix, fast.com, direct
 host, fastme.ir, direct
 host-suffix, nperf.net, direct
@@ -372,6 +372,7 @@ host, speedtest.eyg01.nl, direct
 host, speedtest.fhsu.edu, direct
 host, speedtest.fiuc.net, direct
 host, speedtest.hbci.com, direct
+host, speedtest.ilpt.com, direct
 host, speedtest.inoc.net, direct
 host, speedtest.itel.com, direct
 host, speedtest.k-fo.net, direct
@@ -752,6 +753,7 @@ host, speedtest.netafy.com, direct
 host, speedtest.nethiz.net, direct
 host, speedtest.netpool.in, direct
 host, speedtest.netrack.ru, direct
+host, speedtest.novatio.es, direct
 host, speedtest.oopaya.com, direct
 host, speedtest.opiquad.it, direct
 host, speedtest.quadro.net, direct
