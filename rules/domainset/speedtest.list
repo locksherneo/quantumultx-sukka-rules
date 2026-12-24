@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 3578
+# Type: main; policy: direct; rules: 3617
 host-suffix, fast.com, direct
 host, fastme.ir, direct
 host-suffix, nperf.net, direct
@@ -95,6 +95,7 @@ host, lg-ffm.aeza.net, direct
 host, lnx01.smtns.net, direct
 host, mumst.bfiber.in, direct
 host, ns2.peer.net.in, direct
+host, ookla.ayera.com, direct
 host, ookla.esu10.org, direct
 host, ookla.idnet.net, direct
 host, ookla.sh.com.tr, direct
@@ -325,6 +326,7 @@ host, ookla.kues-data.de, direct
 host, ookla.lanetcie.net, direct
 host, ookla.speedking.in, direct
 host, ookla2.mbspeed.net, direct
+host, ospeed1.cruzio.com, direct
 host, redeultramf.net.br, direct
 host, sky.almotafael.com, direct
 host, sp.hipernet.com.tr, direct
@@ -419,6 +421,7 @@ host, str01.spnet.com.tr, direct
 host, tc1.chtm.hinet.net, direct
 host, test-mi.netoip.com, direct
 host, test.geocity.co.in, direct
+host, test.nextlevel.net, direct
 host, test.rconnects.com, direct
 host, test.vipconnect.mx, direct
 host, testdebit.riv54.fr, direct
@@ -538,6 +541,7 @@ host, speedtest.netone.nl, direct
 host, speedtest.newsxs.nl, direct
 host, speedtest.nocix.net, direct
 host, speedtest.nwlab.org, direct
+host, speedtest.oacys.com, direct
 host-suffix, speedtest.orange.fr, direct
 host-suffix, speedtest.orange.pl, direct
 host, speedtest.osage.net, direct
@@ -647,8 +651,10 @@ host, ookla.pye.as6453.net, direct
 host, ookla.scaleblade.com, direct
 host, ookla.slimnet.com.br, direct
 host, ookla.snt.utwente.nl, direct
+host, ookla.sv1.as6453.net, direct
 host, ookla.svw.as6453.net, direct
 host, ookla.tv2.as6453.net, direct
+host, ookla.unwiredltd.com, direct
 host, ookla.xponnet.com.br, direct
 host, perf1.moji1.sapi.net, direct
 host, pl-1.node.delton.ovh, direct
@@ -703,6 +709,7 @@ host, speedtest.battern.eu, direct
 host, speedtest.beconet.es, direct
 host, speedtest.bnsdfw.com, direct
 host, speedtest.brsk.co.uk, direct
+host, speedtest.caltel.com, direct
 host, speedtest.citelia.es, direct
 host, speedtest.citynet.at, direct
 host, speedtest.comvive.es, direct
@@ -717,6 +724,7 @@ host, speedtest.dgn.net.tr, direct
 host, speedtest.dl.gtel.in, direct
 host, speedtest.dylanit.nl, direct
 host, speedtest.eidnet.org, direct
+host, speedtest.ezwave.com, direct
 host-suffix, speedtest.faelix.net, direct
 host, speedtest.finovy.com, direct
 host, speedtest.gelicon.ru, direct
@@ -767,6 +775,7 @@ host, speedtest.springo.it, direct
 host, speedtest.steppod.io, direct
 host, speedtest.swnnms.net, direct
 host, speedtest.taylor.edu, direct
+host, speedtest.tekify.com, direct
 host, speedtest.tigo.co.cr, direct
 host-suffix, speedtest.timeweb.ru, direct
 host-suffix, speedtest.tjokas.com, direct
@@ -837,6 +846,7 @@ host, storillia.rogers.com, direct
 host, sttoronto.rogers.com, direct
 host, stvaughan.rogers.com, direct
 host, suntechspeedtest.com, direct
+host, surfnetspeedtest.com, direct
 host, tc-speed.kbro.com.tw, direct
 host, test.curionet.com.br, direct
 host, testdebit.laregie.fr, direct
@@ -907,7 +917,9 @@ host, ookla.kernwifi.com.au, direct
 host, ookla.mthnetworks.com, direct
 host, ookla.paulonet.srv.br, direct
 host, ookla2.eaglecable.net, direct
+host, ookla6.eaglecable.net, direct
 host, ooklay2.skynet360.com, direct
+host, sfosfookla.wiline.com, direct
 host, sgn-nperf.verizon.net, direct
 host, skynet.level3.support, direct
 host, sp1.basinbroadband.ca, direct
@@ -1024,6 +1036,7 @@ host-suffix, speedtest.shentel.net, direct
 host, speedtest.sizatek.com, direct
 host, speedtest.skyplay.app, direct
 host, speedtest.slbcloud.fr, direct
+host, speedtest.softcom.net, direct
 host, speedtest.sogetel.net, direct
 host-suffix, speedtest.soraxus.com, direct
 host, speedtest.spacenet.ru, direct
@@ -1170,6 +1183,7 @@ host, speedfuentes.jeyca.net, direct
 host, speedminas.wifiguay.es, direct
 host, speedtest-1.keyubu.com, direct
 host, speedtest-ams.retn.net, direct
+host, speedtest-ebw.telta.de, direct
 host, speedtest-hkg.retn.net, direct
 host, speedtest-lon.retn.net, direct
 host, speedtest-mi.enegan.it, direct
@@ -1192,6 +1206,7 @@ host, speedtest.aattizen.net, direct
 host, speedtest.aeza.network, direct
 host, speedtest.alpenhost.at, direct
 host, speedtest.amnet.net.br, direct
+host, speedtest.apfutura.net, direct
 host, speedtest.as203446.net, direct
 host, speedtest.as210667.net, direct
 host, speedtest.as210699.net, direct
@@ -1286,6 +1301,7 @@ host, speedtest.pineland.net, direct
 host, speedtest.pingless.com, direct
 host, speedtest.planters.net, direct
 host, speedtest.polycomm.net, direct
+host, speedtest.poohslab.xyz, direct
 host, speedtest.previder.net, direct
 host, speedtest.princemj.net, direct
 host, speedtest.pulse.web.tr, direct
@@ -1331,6 +1347,7 @@ host, speedtest1.sxbb.com.au, direct
 host, speedtest1.whsdk12.net, direct
 host, speedtest1a.socket.net, direct
 host, speedtest2.acentek.net, direct
+host, speedtest2.bluefur.net, direct
 host, speedtest2.micronet.in, direct
 host, speedtest25.wiatel.com, direct
 host, speedtest26.csisp.info, direct
@@ -1928,6 +1945,7 @@ host, speedgauge2.optonline.net, direct
 host, speedkonya.fizynet.com.tr, direct
 host, speednet.brsserver.com.br, direct
 host, speedt-mi.lakenetworks.it, direct
+host, speedtest-conc.waveip.org, direct
 host, speedtest-dcy.ideatek.com, direct
 host, speedtest-fra-de.w-net.eu, direct
 host, speedtest-hk.tgb-host.com, direct
@@ -1972,6 +1990,7 @@ host, speedtest.homecomminc.com, direct
 host, speedtest.i3broadband.com, direct
 host, speedtest.igennetworks.in, direct
 host, speedtest.infortec.net.br, direct
+host, speedtest.internet314.com, direct
 host, speedtest.jetspeed.com.br, direct
 host, speedtest.kapteyan.com.tr, direct
 host, speedtest.kdatacenter.com, direct
@@ -2002,6 +2021,7 @@ host, speedtest.powernet.com.ru, direct
 host, speedtest.puraknet.com.br, direct
 host, speedtest.rajeshcable.com, direct
 host, speedtest.respawnhost.com, direct
+host, speedtest.robinsonhss.com, direct
 host, speedtest.rtm.t-mobile.nl, direct
 host, speedtest.samparkinfo.com, direct
 host, speedtest.securing365.com, direct
@@ -2236,6 +2256,7 @@ host, speedtest.routinger.com.br, direct
 host, speedtest.roweinternet.com, direct
 host, speedtest.sea.aixxycode.id, direct
 host, speedtest.serverpronto.com, direct
+host, speedtest.sntc.ca.sailx.co, direct
 host, speedtest.spectrumvoip.com, direct
 host, speedtest.supersonicbb.net, direct
 host, speedtest.syd.netsg.net.au, direct
@@ -2246,6 +2267,7 @@ host, speedtest.unitedtelcom.net, direct
 host, speedtest.us.novoserve.com, direct
 host, speedtest.us.openinfra.com, direct
 host, speedtest.vacastelecom.net, direct
+host, speedtest.vastnetworks.com, direct
 host, speedtest.vc.shawcable.net, direct
 host, speedtest.vel.as205941.net, direct
 host, speedtest.velosonet.com.br, direct
@@ -2332,6 +2354,7 @@ host, alln-ks-st.highlinefast.com, direct
 host, ams.speedtest.flavius.cloud, direct
 host, awaelisp.premiumtechiot.com, direct
 host, ber.wsqm.telekom-dienste.de, direct
+host, ca-speedtest.sitehub.com.ng, direct
 host, ca00svp-speed11.svc.tds.net, direct
 host, chinatelecom.com.cn.dns.ink, direct
 host, de-fra2-lg1.level66.network, direct
@@ -2362,6 +2385,7 @@ host, nyc.speedtest.flavius.cloud, direct
 host, ookla.mci-1.serverforge.org, direct
 host, ooklaspeedtest.as198053.net, direct
 host, ord-cos1-ookla-1.99.network, direct
+host, ost-c1-h1.fmt.prodinfra.com, direct
 host, qld-speedtest.spirit.com.au, direct
 host, sg1-sg.lg.skylineconnect.io, direct
 host, sjdm-speedtest.globe.com.ph, direct
@@ -2400,6 +2424,7 @@ host, speedtest-wi.usinternet.com, direct
 host, speedtest-xg-oki.glbb.ne.jp, direct
 host, speedtest.airmaxnetwork.com, direct
 host, speedtest.ak4digital.com.br, direct
+host, speedtest.americancloud.com, direct
 host, speedtest.ams.atharva.co.id, direct
 host, speedtest.ams.sharktech.net, direct
 host, speedtest.ams14.usenet.farm, direct
@@ -2416,6 +2441,7 @@ host, speedtest.chicago.xiber.net, direct
 host, speedtest.coliseunet.com.br, direct
 host, speedtest.connectbv8.com.br, direct
 host, speedtest.connectjasper.com, direct
+host, speedtest.consamtelecom.com, direct
 host, speedtest.creolineserver.de, direct
 host, speedtest.dal1.nitelusa.net, direct
 host, speedtest.defferrari.com.br, direct
@@ -2471,6 +2497,7 @@ host, speedtest.vanberkelgroep.nl, direct
 host, speedtest.waterloofiber.com, direct
 host, speedtest.whiteprovider.net, direct
 host, speedtest.wiprabroadband.in, direct
+host, speedtest.zetabroadband.com, direct
 host, speedtest001.dnainfotel.com, direct
 host, speedtest01.ber.server.camp, direct
 host, speedtest02a.web.zen.net.uk, direct
@@ -2681,6 +2708,7 @@ host, speedtest.unlimitedfiber.com, direct
 host, speedtest.us-at.kamatera.com, direct
 host, speedtest.us-ch.kamatera.com, direct
 host, speedtest.us-la.kamatera.com, direct
+host, speedtest.us-sc.kamatera.com, direct
 host, speedtest.us-se.kamatera.com, direct
 host, speedtest.us-tx.kamatera.com, direct
 host, speedtest.vie.fdcservers.net, direct
@@ -2821,6 +2849,7 @@ host, speedtest.10gtelecomindia.com, direct
 host, speedtest.ams0.nl.as61049.net, direct
 host, speedtest.ams1.hivelocity.net, direct
 host, speedtest.artofautomation.net, direct
+host, speedtest.aspirebroadband.net, direct
 host, speedtest.bainbridgefiber.com, direct
 host, speedtest.bloomingdalecom.net, direct
 host, speedtest.chie.fdcservers.net, direct
@@ -2854,6 +2883,7 @@ host, speedtest.parishbroadband.com, direct
 host, speedtest.pl-waw.as210558.net, direct
 host, speedtest.plusnetworks.com.br, direct
 host, speedtest.resoundnetworks.com, direct
+host, speedtest.rocketbroadband.net, direct
 host, speedtest.schlueter-server.de, direct
 host, speedtest.sea1.hivelocity.net, direct
 host, speedtest.stadtwerke-soest.de, direct
@@ -2936,6 +2966,7 @@ host, cwf-speedtest-se.clearwave.com, direct
 host, delhispeedtest.onebroadband.in, direct
 host, dlhiooklaspeed1.jioconnect.com, direct
 host, dlhiooklaspeed2.jioconnect.com, direct
+host, fat1-speedtest01.unwiredbb.net, direct
 host, finitytelecom.brsserver.com.br, direct
 host, hmb-tc.wsqm.telekom-dienste.de, direct
 host, jldrooklaspeed1.jioconnect.com, direct
@@ -2990,6 +3021,7 @@ host, speedtest.bigventuresmedia.com, direct
 host-suffix, speedtest.bluespanwireless.com, direct
 host, speedtest.bri01.launtel.net.au, direct
 host, speedtest.ceanettelecom.com.br, direct
+host, speedtest.colera.jctecnics.net, direct
 host, speedtest.csg1.jmfnetworks.net, direct
 host, speedtest.fiberlinknetwork.net, direct
 host, speedtest.foxnettelecom.net.br, direct
@@ -3064,6 +3096,7 @@ host, stosat-jkvl-01.sys.comcast.net, direct
 host, stosat-ndhm-01.sys.comcast.net, direct
 host, stosat-pima-01.sys.comcast.net, direct
 host, stosat-rvlt-01.sys.comcast.net, direct
+host, stosat-scla-01.sys.comcast.net, direct
 host, stosat-smil-01.sys.comcast.net, direct
 host, stosat-tall-01.sys.comcast.net, direct
 host, stsaintjohnwireless.rogers.com, direct
@@ -3203,6 +3236,7 @@ host, stsherbrookewireless.rogers.com, direct
 host, stthunderbaywireless.rogers.com, direct
 host, test.internetliontelecom.com.br, direct
 host, tsdvuspeedtest01p.allstream.com, direct
+host, velocidade.futuredigital.net.br, direct
 host, velocidade.gcnetprovedor.com.br, direct
 host, velocidade.idnetttelecom.com.br, direct
 host, velocidade.tecsattelecom.com.br, direct
@@ -3237,6 +3271,7 @@ host, qoeookla-albq-01.sys.comcast.net, direct
 host, qoeookla-mimi-01.sys.comcast.net, direct
 host, qoeookla-ncst-01.sys.comcast.net, direct
 host, qoeookla-rmnd-01.sys.comcast.net, direct
+host, qoeookla-scla-01.sys.comcast.net, direct
 host, qoeookla-seat-01.sys.comcast.net, direct
 host, ran-r450-speedtest.metrocomm.com, direct
 host, reunion3.d2m.c2d.liveservices.fr, direct
@@ -3429,6 +3464,7 @@ host, speedtest.oswgilaa.metronetinc.com, direct
 host, speedtest.phnxaz19.metronetinc.com, direct
 host, speedtest.redbirdcommunications.ca, direct
 host, speedtest.rochmnaa.metronetinc.com, direct
+host, speedtest.santlloren.jctecnics.net, direct
 host, speedtest.sycmilaa.metronetinc.com, direct
 host, speedtest.tlhsflaa.metronetinc.com, direct
 host, speedtest.zivlinaa.metronetinc.com, direct
@@ -3549,9 +3585,11 @@ host, wellington-speedtest.connectwithusa.com, direct
 host, aldlmi-speedtest-ookla-01.st.charter.com, direct
 host, ksczks-speedtest-ookla-01.st.charter.com, direct
 host, lsanca-speedtest-ookla-02.st.charter.com, direct
+host, mtpkca-speedtest-ookla-01.st.charter.com, direct
 host, oxfrma-speedtest-ookla-01.st.charter.com, direct
 host, phoenixim-speedtest.commnetbroadband.com, direct
 host, ptldme-speedtest-ookla-01.st.charter.com, direct
+host, snloca-speedtest-ookla-01.st.charter.com, direct
 host, speedtest-adl.sa.au.hostuniversal.com.au, direct
 host, speedtest-buffalo.greenlightnetworks.com, direct
 host, speedtest-limestonecoast.optusnet.com.au, direct
@@ -3565,6 +3603,7 @@ host, speedtest-mel.vic.au.hostuniversal.com.au, direct
 host, speedtest-syd.nsw.au.hostuniversal.com.au, direct
 host, chich0003ooklaspeedtestserver01.wiline.com, direct
 host, ookla.speedtest.freethought-internet.co.uk, direct
+host, sfosf0003paxiospeedtestserver01.wiline.com, direct
 host, speedtest-baltimore.greenlightnetworks.com, direct
 host, speedtest-bethlehem.greenlightnetworks.com, direct
 host, speedtest-rochester.greenlightnetworks.com, direct
