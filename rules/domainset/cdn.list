@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/domainset/cdn.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 4704
+# Type: main; policy: direct; rules: 4707
 host, 0x0.st, direct
 host, eep.io, direct
 host-suffix, esm.sh, direct
@@ -1557,6 +1557,7 @@ host, data.osmand.net, direct
 host, dims.apnews.com, direct
 host-suffix, divio-media.net, direct
 host, dl.airdroid.com, direct
+host-suffix, elfsightcdn.com, direct
 host, embed.twitch.tv, direct
 host, es.pinkbike.org, direct
 host, eu1.hamreus.com, direct
@@ -3000,6 +3001,7 @@ host-suffix, media.amplience.net, direct
 host, media.breitbart.com, direct
 host, media.crazyshit.com, direct
 host, media.glassdoor.com, direct
+host, media.jewelfeed.com, direct
 host, media.karousell.com, direct
 host, media.newyorker.com, direct
 host, media.shopimind.com, direct
@@ -3123,6 +3125,7 @@ host, assets-fe.change.org, direct
 host, assets-v2.i-scmp.com, direct
 host, assets.bitwarden.com, direct
 host, assets.cloudpilot.ai, direct
+host, assets.coderabbit.ai, direct
 host, assets.coingecko.com, direct
 host, assets.dnsfilter.com, direct
 host, assets.endorsely.com, direct

@@ -1,7 +1,7 @@
 # Quantumult X Sukka semantic audit
 
 - Sources: 69
-- Native filter rules: 661878
+- Native filter rules: 661787
 - Removed Sukka markers: 1
 - Removed duplicate rules: 0
 - Deferred IP rules: 52
@@ -11,13 +11,13 @@
 | Source | Policy | Rules | Deferred IP | Rewrite |
 | --- | --- | ---: | ---: | ---: |
 | `domainset/apple_cdn` | `direct` | 159 | 0 | 0 |
-| `domainset/cdn` | `direct` | 4704 | 0 | 0 |
-| `domainset/download` | `direct` | 1971 | 0 | 0 |
+| `domainset/cdn` | `direct` | 4707 | 0 | 0 |
+| `domainset/download` | `direct` | 1970 | 0 | 0 |
 | `domainset/game-download` | `direct` | 52 | 0 | 0 |
 | `domainset/icloud_private_relay` | `reject` | 6 | 0 | 0 |
-| `domainset/reject` | `reject` | 152367 | 0 | 0 |
-| `domainset/reject_extra` | `reject` | 360612 | 0 | 0 |
-| `domainset/reject_phishing` | `reject` | 127351 | 0 | 0 |
+| `domainset/reject` | `reject` | 152571 | 0 | 0 |
+| `domainset/reject_extra` | `reject` | 360714 | 0 | 0 |
+| `domainset/reject_phishing` | `reject` | 127303 | 0 | 0 |
 | `domainset/speedtest` | `direct` | 3618 | 0 | 0 |
 | `non_ip/ai` | `proxy` | 60 | 0 | 0 |
 | `non_ip/apple_cdn` | `direct` | 0 | 0 | 0 |
@@ -27,7 +27,7 @@
 | `non_ip/cdn` | `direct` | 85 | 0 | 0 |
 | `non_ip/cloudmounter` | `proxy` | 0 | 0 | 0 |
 | `non_ip/direct` | `direct` | 183 | 0 | 0 |
-| `non_ip/domestic` | `direct` | 881 | 0 | 0 |
+| `non_ip/domestic` | `direct` | 883 | 0 | 0 |
 | `non_ip/download` | `direct` | 9 | 0 | 0 |
 | `non_ip/gitlab` | `proxy` | 1 | 0 | 0 |
 | `non_ip/global` | `proxy` | 1278 | 0 | 0 |
@@ -62,7 +62,7 @@
 | `ip/apple_services` | `proxy` | 10 | 0 | 0 |
 | `ip/cdn` | `direct` | 3 | 0 | 0 |
 | `ip/china_ip` | `direct` | 3865 | 0 | 0 |
-| `ip/china_ip_ipv6` | `direct` | 1658 | 0 | 0 |
+| `ip/china_ip_ipv6` | `direct` | 1305 | 0 | 0 |
 | `ip/domestic` | `direct` | 2 | 0 | 0 |
 | `ip/download` | `direct` | 11 | 0 | 0 |
 | `ip/lan` | `direct` | 11 | 0 | 0 |

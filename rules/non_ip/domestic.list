@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/non_ip/domestic.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 881
+# Type: main; policy: direct; rules: 883
 host-suffix, 3.cn, direct
 host-suffix, 6.cn, direct
 host-suffix, t.cn, direct
@@ -443,6 +443,7 @@ host-suffix, sinajs.com, direct
 host-suffix, snssdk.com, direct
 host-suffix, sohucs.com, direct
 host-suffix, soulapp.cn, direct
+host-suffix, ssrcdn.com, direct
 host-suffix, suning.com, direct
 host-suffix, szbdyd.com, direct
 host-suffix, taobao.com, direct
@@ -549,6 +550,7 @@ host-suffix, kdslife.com, direct
 host-suffix, keepcdn.com, direct
 host, kms.03k.org, direct
 host-suffix, ksosoft.com, direct
+host-suffix, kuaishou.cn, direct
 host-suffix, kwaicdn.com, direct
 host-suffix, landian.vip, direct
 host-suffix, leetcode.cn, direct
