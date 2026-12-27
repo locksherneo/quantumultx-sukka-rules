@@ -1,7 +1,7 @@
 # Quantumult X Sukka semantic audit
 
 - Sources: 69
-- Native filter rules: 661924
+- Native filter rules: 661954
 - Removed Sukka markers: 1
 - Removed duplicate rules: 0
 - Deferred IP rules: 52
@@ -11,13 +11,13 @@
 | Source | Policy | Rules | Deferred IP | Rewrite |
 | --- | --- | ---: | ---: | ---: |
 | `domainset/apple_cdn` | `direct` | 159 | 0 | 0 |
-| `domainset/cdn` | `direct` | 4707 | 0 | 0 |
+| `domainset/cdn` | `direct` | 4711 | 0 | 0 |
 | `domainset/download` | `direct` | 1970 | 0 | 0 |
 | `domainset/game-download` | `direct` | 52 | 0 | 0 |
 | `domainset/icloud_private_relay` | `reject` | 6 | 0 | 0 |
-| `domainset/reject` | `reject` | 152641 | 0 | 0 |
-| `domainset/reject_extra` | `reject` | 360829 | 0 | 0 |
-| `domainset/reject_phishing` | `reject` | 127252 | 0 | 0 |
+| `domainset/reject` | `reject` | 152683 | 0 | 0 |
+| `domainset/reject_extra` | `reject` | 360684 | 0 | 0 |
+| `domainset/reject_phishing` | `reject` | 127226 | 0 | 0 |
 | `domainset/speedtest` | `direct` | 3620 | 0 | 0 |
 | `non_ip/ai` | `proxy` | 60 | 0 | 0 |
 | `non_ip/apple_cdn` | `direct` | 0 | 0 | 0 |
@@ -27,7 +27,7 @@
 | `non_ip/cdn` | `direct` | 85 | 0 | 0 |
 | `non_ip/cloudmounter` | `proxy` | 0 | 0 | 0 |
 | `non_ip/direct` | `direct` | 183 | 0 | 0 |
-| `non_ip/domestic` | `direct` | 883 | 0 | 0 |
+| `non_ip/domestic` | `direct` | 928 | 0 | 0 |
 | `non_ip/download` | `direct` | 9 | 0 | 0 |
 | `non_ip/gitlab` | `proxy` | 1 | 0 | 0 |
 | `non_ip/global` | `proxy` | 1278 | 0 | 0 |
@@ -57,12 +57,12 @@
 | `non_ip/stream_tw` | `proxy` | 37 | 0 | 0 |
 | `non_ip/stream_us` | `proxy` | 48 | 0 | 0 |
 | `non_ip/telegram` | `proxy` | 14 | 0 | 0 |
-| `non_ip/domestic_cdn` | `proxy` | 46 | 0 | 0 |
+| `non_ip/domestic_cdn` | `proxy` | 140 | 0 | 0 |
 | `ip/ai` | `proxy` | 854 | 0 | 0 |
 | `ip/apple_services` | `proxy` | 10 | 0 | 0 |
 | `ip/cdn` | `direct` | 3 | 0 | 0 |
 | `ip/china_ip` | `direct` | 3866 | 0 | 0 |
-| `ip/china_ip_ipv6` | `direct` | 1305 | 0 | 0 |
+| `ip/china_ip_ipv6` | `direct` | 1321 | 0 | 0 |
 | `ip/domestic` | `direct` | 2 | 0 | 0 |
 | `ip/download` | `direct` | 11 | 0 | 0 |
 | `ip/lan` | `direct` | 11 | 0 | 0 |

@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/domainset/cdn.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 4707
+# Type: main; policy: direct; rules: 4711
 host, 0x0.st, direct
 host, eep.io, direct
 host-suffix, esm.sh, direct
@@ -832,6 +832,7 @@ host, auth.split.io, direct
 host-suffix, awsstatic.com, direct
 host, badge.fury.io, direct
 host-suffix, bbystatic.com, direct
+host-suffix, bgbstatic.com, direct
 host-suffix, bigcontent.io, direct
 host-suffix, bitgetimg.com, direct
 host-suffix, bnbstatic.com, direct
@@ -1146,6 +1147,7 @@ host-suffix, cdn.ifixit.com, direct
 host, cdn.inviter.co, direct
 host, cdn.ipwhois.io, direct
 host, cdn.jitbit.com, direct
+host, cdn.jjdsn.site, direct
 host, cdn.kinsta.com, direct
 host, cdn.logbase.io, direct
 host, cdn.masto.host, direct
@@ -1600,6 +1602,7 @@ host, img.177pica.com, direct
 host, img.appledb.dev, direct
 host, img.apponic.com, direct
 host, img.freepik.com, direct
+host, img.gurenla.com, direct
 host, img.javynow.com, direct
 host, img.logokit.com, direct
 host, img.ltyears.com, direct
@@ -3116,6 +3119,7 @@ host, widget.usepylon.com, direct
 host, widget.usersnap.com, direct
 host, wpmedia.tealium.com, direct
 host, www-static.ripe.net, direct
+host, wwwfile.realtek.com, direct
 host-suffix, aayinltcs.arduino.cc, direct
 host, appassets.mvtdev.com, direct
 host, apps.bazaarvoice.com, direct
