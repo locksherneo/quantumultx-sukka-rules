@@ -77,10 +77,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 156173,
+      "rules": 156333,
       "source": "domainset/reject",
       "statistics": {
-        "source_rule_lines": 156173
+        "source_rule_lines": 156333
       }
     },
     {
@@ -90,10 +90,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 362114,
+      "rules": 362191,
       "source": "domainset/reject_extra",
       "statistics": {
-        "source_rule_lines": 362114
+        "source_rule_lines": 362191
       }
     },
     {
@@ -103,10 +103,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 127458,
+      "rules": 127506,
       "source": "domainset/reject_phishing",
       "statistics": {
-        "source_rule_lines": 127458
+        "source_rule_lines": 127506
       }
     },
     {
@@ -116,11 +116,11 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 3621,
+      "rules": 3623,
       "source": "domainset/speedtest",
       "statistics": {
         "markers_removed": 1,
-        "source_rule_lines": 3622
+        "source_rule_lines": 3624
       }
     },
     {
@@ -812,10 +812,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 3863,
+      "rules": 3860,
       "source": "ip/china_ip",
       "statistics": {
-        "source_rule_lines": 3863
+        "source_rule_lines": 3860
       }
     },
     {
@@ -1083,12 +1083,12 @@
     }
   ],
   "successful_sources": 69,
-  "total_rules": 667073,
+  "total_rules": 667357,
   "totals": {
     "markers_removed": 1,
     "no_resolve_not_supported": 1033,
     "reject_action_normalized": 2,
-    "source_rule_lines": 667441,
+    "source_rule_lines": 667725,
     "unsupported_and": 54,
     "unsupported_dest_port": 1,
     "unsupported_process_name": 75,
