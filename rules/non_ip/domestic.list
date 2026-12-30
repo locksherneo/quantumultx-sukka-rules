@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/non_ip/domestic.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 928
+# Type: main; policy: direct; rules: 933
 host-suffix, 3.cn, direct
 host-suffix, 6.cn, direct
 host-suffix, t.cn, direct
@@ -384,8 +384,10 @@ host-suffix, hc-cdn.com, direct
 host-suffix, hemaos.com, direct
 host-suffix, heytap.com, direct
 host-suffix, huawei.com, direct
+host-suffix, huazhu.com, direct
 host-suffix, huolala.cn, direct
 host-suffix, hwccpc.com, direct
+host-suffix, hworld.com, direct
 host-suffix, hwtrip.com, direct
 host, i.dell.com, direct
 host-suffix, ipanda.com, direct
@@ -786,6 +788,7 @@ host-suffix, fqnovelpic.com, direct
 host-suffix, guoguo-app.com, direct
 host-suffix, heytapmobi.com, direct
 host-suffix, hihonorcdn.com, direct
+host-suffix, hypergryph.com, direct
 host-suffix, icourse163.org, direct
 host-suffix, kuaishouzt.com, direct
 host-suffix, leleketang.com, direct
@@ -838,6 +841,7 @@ host-suffix, toutiaopage.com, direct
 host-suffix, xiaoaisound.com, direct
 host-suffix, xiaohongshu.com, direct
 host-suffix, aicoinstorge.com, direct
+host, api.deepseek.com, direct
 host-suffix, baiducontent.com, direct
 host-suffix, byted-static.com, direct
 host-suffix, cailianpress.com, direct
@@ -871,6 +875,7 @@ host-suffix, dl.bscstorage.net, direct
 host-suffix, fengkongcloud.com, direct
 host-suffix, huoshanstatic.com, direct
 host-suffix, pphimalayanrt.com, direct
+host-suffix, servicewechat.com, direct
 host-suffix, tencent-cloud.com, direct
 host-suffix, tencent-cloud.net, direct
 host-suffix, toutiaostatic.com, direct
