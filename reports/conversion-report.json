@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "deferred_ip_rules": 52,
+  "deferred_ip_rules": 56,
   "failed_sources": [],
   "repository": "locksherneo/quantumultx-sukka-rules",
   "rewrite_rules": 179,
@@ -77,10 +77,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 156731,
+      "rules": 156799,
       "source": "domainset/reject",
       "statistics": {
-        "source_rule_lines": 156731
+        "source_rule_lines": 156799
       }
     },
     {
@@ -90,10 +90,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 364436,
+      "rules": 364840,
       "source": "domainset/reject_extra",
       "statistics": {
-        "source_rule_lines": 364436
+        "source_rule_lines": 364840
       }
     },
     {
@@ -103,10 +103,10 @@
       "policy": "reject",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 127292,
+      "rules": 127405,
       "source": "domainset/reject_phishing",
       "statistics": {
-        "source_rule_lines": 127292
+        "source_rule_lines": 127405
       }
     },
     {
@@ -181,10 +181,13 @@
       }
     },
     {
-      "deferred_ip": 1,
+      "deferred_ip": 5,
       "issues": {
         "no_resolve_not_supported": [
-          "IP-CIDR,17.0.0.0/8,no-resolve"
+          "IP-CIDR,17.0.0.0/8,no-resolve",
+          "IP-CIDR6,2403:300:a42::/48,no-resolve",
+          "IP-CIDR6,2403:300:a51::/48,no-resolve",
+          "IP-CIDR6,2620:149:a44::/48,no-resolve"
         ],
         "unsupported_process_name": [
           "PROCESS-NAME,CoreLocationAgent",
@@ -200,8 +203,8 @@
       "rules": 16,
       "source": "non_ip/apple_services",
       "statistics": {
-        "no_resolve_not_supported": 1,
-        "source_rule_lines": 25,
+        "no_resolve_not_supported": 5,
+        "source_rule_lines": 29,
         "unsupported_process_name": 8
       }
     },
@@ -825,10 +828,10 @@
       "policy": "direct",
       "recovered_domains": 0,
       "rewrite": 0,
-      "rules": 1312,
+      "rules": 1304,
       "source": "ip/china_ip_ipv6",
       "statistics": {
-        "source_rule_lines": 1312
+        "source_rule_lines": 1304
       }
     },
     {
@@ -1083,12 +1086,12 @@
     }
   ],
   "successful_sources": 69,
-  "total_rules": 669822,
+  "total_rules": 670399,
   "totals": {
     "markers_removed": 1,
-    "no_resolve_not_supported": 1033,
+    "no_resolve_not_supported": 1037,
     "reject_action_normalized": 2,
-    "source_rule_lines": 670190,
+    "source_rule_lines": 670771,
     "unsupported_and": 54,
     "unsupported_dest_port": 1,
     "unsupported_process_name": 75,
