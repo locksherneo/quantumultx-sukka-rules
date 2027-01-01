@@ -2,7 +2,7 @@
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
 # Upstream: https://github.com/SukkaW/Surge
 # License: AGPL-3.0
-# Type: main; policy: direct; rules: 3624
+# Type: main; policy: direct; rules: 3627
 host-suffix, fast.com, direct
 host, fastme.ir, direct
 host-suffix, nperf.net, direct
@@ -460,6 +460,7 @@ host, ookla-mi01.nexim.it, direct
 host, ookla-mil.seeweb.it, direct
 host, ookla.dl.as4755.net, direct
 host-suffix, ookla.ham1.x-ion.de, direct
+host, ookla.kalafunga.net, direct
 host, ookla.mu.as6453.net, direct
 host, ookla.surnet.com.tr, direct
 host, ookla01.citynet.net, direct
@@ -2742,6 +2743,7 @@ host, speedtestlscr.vexusfiber.com, direct
 host, speedtestmadrid2.vodafone.es, direct
 host, speedtestmia.gethotwired.com, direct
 host, speedtestmm01.interplanet.it, direct
+host, speedtestserver.nntitalia.it, direct
 host, speedtestsirsa.tripleplay.in, direct
 host, speedtestvr01.interplanet.it, direct
 host, spetstfla04.timbrasil.com.br, direct
@@ -3025,6 +3027,7 @@ host, speedtest.bigventuresmedia.com, direct
 host-suffix, speedtest.bluespanwireless.com, direct
 host, speedtest.bri01.launtel.net.au, direct
 host, speedtest.ceanettelecom.com.br, direct
+host, speedtest.clickinformatica.net, direct
 host, speedtest.colera.jctecnics.net, direct
 host, speedtest.csg1.jmfnetworks.net, direct
 host, speedtest.fiberlinknetwork.net, direct
