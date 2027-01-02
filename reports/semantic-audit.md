@@ -1,7 +1,7 @@
 # Quantumult X Sukka semantic audit
 
 - Sources: 69
-- Native filter rules: 670399
+- Native filter rules: 670479
 - Removed Sukka markers: 1
 - Removed duplicate rules: 0
 - Deferred IP rules: 56
@@ -15,9 +15,9 @@
 | `domainset/download` | `direct` | 1970 | 0 | 0 |
 | `domainset/game-download` | `direct` | 52 | 0 | 0 |
 | `domainset/icloud_private_relay` | `reject` | 6 | 0 | 0 |
-| `domainset/reject` | `reject` | 156799 | 0 | 0 |
-| `domainset/reject_extra` | `reject` | 364840 | 0 | 0 |
-| `domainset/reject_phishing` | `reject` | 127405 | 0 | 0 |
+| `domainset/reject` | `reject` | 156940 | 0 | 0 |
+| `domainset/reject_extra` | `reject` | 364897 | 0 | 0 |
+| `domainset/reject_phishing` | `reject` | 127287 | 0 | 0 |
 | `domainset/speedtest` | `direct` | 3627 | 0 | 0 |
 | `non_ip/ai` | `proxy` | 60 | 0 | 0 |
 | `non_ip/apple_cdn` | `direct` | 0 | 0 | 0 |
